@@ -1,0 +1,19 @@
+{
+  "name": "my-backend",
+  "version": "1.0.0",
+  "description": "A beginner walkthrough of core Node.js concepts and a simple Express web server.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["nodejs", "express", "backend", "learning"],
+  "author": "Ooi Chien Zhen",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
